@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""merge-strings 脚本的行为测试：在临时目录构造工程 res 与翻译包，跑真实合并并断言。"""
+"""merge-tolgee-strings 脚本的行为测试：在临时目录构造工程 res 与翻译包，跑真实合并并断言。"""
 import importlib.util
 import io
 import json

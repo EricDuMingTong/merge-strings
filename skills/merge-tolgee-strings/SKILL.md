@@ -1,25 +1,25 @@
 ---
-name: merge-strings
-description: 把翻译包中的多语言字符串合并进 Android 工程本地 res。支持 /merge-strings <翻译包文件夹> 与 /merge-strings [tolgee] <Tolgee 回稿网址>（自动下载、解压到工程根目录再合并）。仅在用户显式调用时使用。
+name: merge-tolgee-strings
+description: 把翻译包中的多语言字符串合并进 Android 工程本地 res。支持 /merge-tolgee-strings <翻译包文件夹> 与 /merge-tolgee-strings [tolgee] <Tolgee 回稿网址>（自动下载、解压到工程根目录再合并）。仅在用户显式调用时使用。
 disable-model-invocation: true
 ---
 
-# merge-strings
+# merge-tolgee-strings
 
 用户显式调用本 SKILL 后，按流程一次执行完并回报结果。目标 **快速完成**：不要查知识库，不要检索业务代码，不要 dry-run，不要编译，不要 git diff，不要对照 HEAD，不要手改 XML，失败后不要重试，不要尝试修复。工程 res 能按下面规则唯一确定时，不要提问模块。
 
 先定位本 SKILL 目录（`SKILL.md` 所在目录，记为 `<SKILL_DIR>`）。安装后常见路径：
 
-- `.agents/skills/merge-strings`
-- `.claude/skills/merge-strings`
-- `.cursor/skills/merge-strings`
+- `.agents/skills/merge-tolgee-strings`
+- `.claude/skills/merge-tolgee-strings`
+- `.cursor/skills/merge-tolgee-strings`
 
 后续脚本一律使用 `<SKILL_DIR>/scripts/...`。路径有空格时加引号；Windows 用 `python`。在工程根目录执行。
 
 ## 入口判定
 
-- `/merge-strings tolgee <回稿网址>` 或 `/merge-strings <回稿网址>`（参数是 http/https 网址即视为回稿网址）：Tolgee 回稿模式，先执行「Tolgee 下载」再执行「通用合并」。
-- `/merge-strings <翻译包目录>`：本地翻译包模式，直接执行「通用合并」。
+- `/merge-tolgee-strings tolgee <回稿网址>` 或 `/merge-tolgee-strings <回稿网址>`（参数是 http/https 网址即视为回稿网址）：Tolgee 回稿模式，先执行「Tolgee 下载」再执行「通用合并」。
+- `/merge-tolgee-strings <翻译包目录>`：本地翻译包模式，直接执行「通用合并」。
 
 ## Tolgee 回稿模式
 
