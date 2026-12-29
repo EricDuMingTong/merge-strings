@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+**/tolgee_key.txt
+/tolgee_*/
+/tolgee_*.zip
